@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sudiksha · Media Kit · @sudsstyles</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #F5F0E8;
+    --warm-white: #FAF8F4;
+    --charcoal: #1C1B18;
+    --warm-mid: #6B6560;
+    --accent: #8B6F47;
+    --accent-light: #C4A882;
+    --rule: #D8D0C4;
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    background: var(--cream);
+    color: var(--charcoal);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 32px 80px;
+    animation: fadeUp 0.9s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--rule);
+    gap: 24px;
+  }
+
+  .header-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+  }
+
+  .header-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 5.5vw, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #0D0C0A;
+  }
+
+  .header-name em {
+    display: block;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: #6B4F2A;
+    text-transform: none;
+    font-size: 0.62em;
+    margin-top: 4px;
+  }
+
+  .header-handle {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--warm-mid);
+    margin-top: 20px;
+  }
+
+  .header-right { text-align: right; }
+
+  .header-tag {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--warm-mid);
+    line-height: 1.7;
+  }
+
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #6B4F2A;
+    margin-bottom: 20px;
+    margin-top: 52px;
+    font-weight: 400;
+  }
+
+  .positioning { margin-top: 52px; }
+
+  .positioning-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(22px, 3.5vw, 30px);
+    font-weight: 500;
+    line-height: 1.45;
+    color: #0D0C0A;
+    max-width: 620px;
+    border-left: 2px solid var(--accent);
+    padding-left: 24px;
+  }
+
+  .positioning-quote em { font-style: italic; color: #6B4F2A; }
+
+  .positioning-sub {
+    font-size: 13px;
+    color: #3D3A35;
+    line-height: 1.8;
+    margin-top: 20px;
+    max-width: 560px;
+    padding-left: 26px;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-top: 8px;
+  }
+
+  .stat-cell {
+    background: var(--warm-white);
+    padding: 28px 24px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat-cell::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+
+  .stat-cell:hover::before { transform: scaleX(1); }
+
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 600;
+    color: #0D0C0A;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+
+  .stat-number sup { font-size: 16px; vertical-align: super; color: #6B4F2A; }
+
+  .stat-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #3D3A35;
+    margin-top: 8px;
+    font-weight: 400;
+  }
+
+  .stat-note {
+    font-size: 10px;
+    color: var(--accent-light);
+    margin-top: 4px;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .highlight-bar {
+    background: var(--charcoal);
+    color: var(--cream);
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .highlight-bar-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.5;
+    opacity: 0.9;
+  }
+
+  .highlight-bar-stat {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 300;
+    color: var(--accent-light);
+    white-space: nowrap;
+  }
+
+  .audience-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 8px;
+  }
+
+  .audience-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    padding: 24px;
+  }
+
+  .audience-card-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #6B4F2A;
+    margin-bottom: 12px;
+    font-weight: 400;
+  }
+
+  .audience-card-body {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #0D0C0A;
+    font-weight: 500;
+  }
+
+  .services-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    padding: 18px 20px;
+    transition: border-color 0.2s;
+  }
+
+  .service-item:hover { border-color: var(--accent-light); }
+
+  .service-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-top: 6px;
+    flex-shrink: 0;
+  }
+
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0D0C0A;
+  }
+
+  .service-desc {
+    font-size: 11px;
+    color: #3D3A35;
+    margin-top: 3px;
+    line-height: 1.5;
+  }
+
+  .diff-block {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    border-left: 3px solid var(--accent);
+    padding: 32px 32px 28px;
+    margin-top: 8px;
+  }
+
+  .diff-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(19px, 2.8vw, 24px);
+    font-style: italic;
+    line-height: 1.55;
+    color: var(--charcoal);
+  }
+
+  .diff-text em { color: var(--accent); font-style: normal; }
+
+  .contact-block {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    margin-top: 8px;
+  }
+
+  .contact-cell { background: var(--charcoal); padding: 24px; }
+
+  .contact-cell-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 8px;
+  }
+
+  .contact-cell-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    color: var(--cream);
+    font-style: italic;
+  }
+
+  .footer {
+    margin-top: 52px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .footer-left {
+    font-family: 'DM Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+  }
+
+  .footer-right {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--warm-mid);
+  }
+
+  @media (max-width: 600px) {
+    .header { grid-template-columns: 1fr; }
+    .header-right { text-align: left; }
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+    .audience-grid { grid-template-columns: 1fr; }
+    .services-list { grid-template-columns: 1fr; }
+    .contact-block { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div>
+      <p class="header-eyebrow">Media Kit · 2025</p>
+      <h1 class="header-name">Sudiksha<em>UGC Creator · @sudsstyles</em></h1>
+    </div>
+    <div class="header-right">
+      <p class="header-tag">
+        UGC Creator<br>
+        Fashion · Lifestyle · Tech<br>
+        Content that converts
+      </p>
+    </div>
+  </header>
+
+  <section class="positioning">
+    <p class="section-label">Who I Am</p>
+    <p class="positioning-quote">
+      Fashion graduate. UGC creator. The person your audience <em>actually listens to</em> when they want to know what to wear.
+    </p>
+    <p class="positioning-sub">
+      Based in Dublin · NIFT Delhi graduate (B.Des, Luxury Leather) · Former Art Director · Now creating conversion-focused content for brands that want to look exceptional on camera.
+    </p>
+  </section>
+
+  <section>
+    <p class="section-label">By the Numbers</p>
+    <div class="stats-grid">
+      <div class="stat-cell">
+        <div class="stat-number">77.8<sup>K</sup></div>
+        <div class="stat-label">Views · Single Reel</div>
+        <div class="stat-note">Personal style content</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">60.5<sup>K</sup></div>
+        <div class="stat-label">Unique Accounts Reached</div>
+        <div class="stat-note">One reel · two formats</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">4.4<sup>K</sup></div>
+        <div class="stat-label">Saves</div>
+        <div class="stat-note">Highest intent metric</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">860<sup>+</sup></div>
+        <div class="stat-label">Comments</div>
+        <div class="stat-note">Active conversation</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">1<sup>K+</sup></div>
+        <div class="stat-label">New Follows</div>
+        <div class="stat-note">From one reel</div>
+      </div>
+      <div class="stat-cell">
+        <div class="stat-number">125<sup>K</sup></div>
+        <div class="stat-label">Profile Views</div>
+        <div class="stat-note">Last 30 days</div>
+      </div>
+    </div>
+    <div class="highlight-bar">
+      <span class="highlight-bar-text">Average watch time on fashion content — industry average is 15–20s</span>
+      <span class="highlight-bar-stat">50s avg. watch time</span>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">Who's Watching</p>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <p class="audience-card-title">Demographics</p>
+        <p class="audience-card-body">Women aged 20–35 · Style-conscious · Based in Ireland & EU · English-speaking · Aspirational but grounded</p>
+      </div>
+      <div class="audience-card">
+        <p class="audience-card-title">Mindset</p>
+        <p class="audience-card-body">They don't just watch — they DM asking for complete wardrobe overhauls. High-intent, high-trust audience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">Why It Works</p>
+    <div class="diff-block">
+      <p class="diff-text">
+        My audience treats me like a friend with <em>exceptional taste</em> — not a brand account. That trust is what turns content into conversions. They save, share, and act.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">What I Create</p>
+    <div class="services-list">
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Short-Form Reels</div><div class="service-desc">Hook-led, retention-optimised, scripted & styled in-house</div></div></div>
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Carousels</div><div class="service-desc">Saveable, educational — built for shares & DM triggers</div></div></div>
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Static Photography</div><div class="service-desc">Editorial-quality product & lifestyle stills</div></div></div>
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Caption & Hook Copy</div><div class="service-desc">Repurposable across your brand channels</div></div></div>
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Testimonial Content</div><div class="service-desc">Authentic, first-person product experience</div></div></div>
+      <div class="service-item"><div class="service-dot"></div><div><div class="service-name">Style Guides</div><div class="service-desc">Brand-led styling content designed to save & share</div></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="section-label">Let's Work Together</p>
+    <div class="contact-block">
+      <div class="contact-cell"><p class="contact-cell-label">Email</p><p class="contact-cell-value">sudikshaugc@gmail.com</p></div>
+      <div class="contact-cell"><p class="contact-cell-label">Instagram</p><p class="contact-cell-value">@sudsstyles</p></div>
+      <div class="contact-cell"><p class="contact-cell-label">Based In</p><p class="contact-cell-value">Dublin, Ireland · EU</p></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p class="footer-left">@sudsstyles · Media Kit · 2025</p>
+    <p class="footer-right">Rates available on request</p>
+  </footer>
+
+</div>
+</body>
+</html>
